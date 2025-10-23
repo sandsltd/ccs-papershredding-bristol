@@ -6,11 +6,11 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-6">
-              About Our Exeter Paper Shredding Service
+              About Our Bristol Paper Shredding Service
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Your trusted paper shredding service for Exeter, Crediton, and Honiton. 
-              We provide secure document destruction for homes and businesses across Devon.
+              Your trusted paper shredding service for Bristol, Bath, and Gloucester. 
+              We provide secure document destruction for homes and businesses across the region.
             </p>
           </div>
         </div>
@@ -23,7 +23,7 @@ export default function AboutPage() {
             <h2>Professional Document Destruction Services</h2>
             <p>
               We provide professional paper shredding solutions for both residential and commercial clients 
-              throughout Exeter, Crediton, Honiton, and the surrounding Devon area. Our specialised 
+              throughout Bristol, Bath, Gloucester, and the surrounding areas. Our specialised 
               collection service ensures secure document destruction for customers across these locations.
             </p>
 
@@ -37,7 +37,7 @@ export default function AboutPage() {
 
             <h3>Why Choose Us?</h3>
             <ul>
-              <li><strong>Dedicated Service Area:</strong> Specialised collection service for Exeter, Crediton, and Honiton</li>
+              <li><strong>Dedicated Service Area:</strong> Specialised collection service for Bristol, Bath, and Gloucester</li>
               <li><strong>Fully Compliant:</strong> All services meet BS EN 15713 standards</li>
               <li><strong>Flexible Collections:</strong> Same-day and scheduled services available</li>
               <li><strong>Certificate of Destruction:</strong> Provided for all shredding services</li>
@@ -55,8 +55,8 @@ export default function AboutPage() {
 
             <h3>Our Service Areas</h3>
             <p>
-              Our specialised collection service covers Exeter, Crediton, Honiton, and surrounding areas 
-              including Exmouth, Dawlish, Teignmouth, and many other locations across Devon.
+              Our specialised collection service covers Bristol, Bath, Gloucester, and surrounding areas 
+              including Swindon, Cheltenham, Weston-super-Mare, and many other locations across the region.
             </p>
           </div>
         </div>

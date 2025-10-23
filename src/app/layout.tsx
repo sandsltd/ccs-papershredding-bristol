@@ -17,17 +17,17 @@ import CriticalCSS from "../components/CriticalCSS";
 import StructuredData from "../components/StructuredData";
 
 export const metadata: Metadata = {
-  title: "Paper Shredding Exeter | Professional Document Destruction | Secure Shredding",
-  description: "Professional paper shredding services in Exeter. Secure document destruction for homes and businesses. BS EN 15713 compliant. Collection and drop-off services available. Free quotes.",
-  keywords: "paper shredding exeter, document destruction exeter, secure shredding exeter, confidential waste exeter, shredding service exeter, document disposal exeter, paper destruction exeter",
+  title: "Paper Shredding Bristol | Professional Document Destruction | Secure Shredding",
+  description: "Professional paper shredding services in Bristol. Secure document destruction for homes and businesses. BS EN 15713 compliant. Collection and drop-off services available. Free quotes.",
+  keywords: "paper shredding bristol, document destruction bristol, secure shredding bristol, confidential waste bristol, shredding service bristol, document disposal bristol, paper destruction bristol",
   alternates: {
-    canonical: "https://papershreddingexeter.co.uk",
+    canonical: "https://papershreddingbristol.co.uk",
   },
   openGraph: {
-    title: "Paper Shredding Exeter | Professional Document Destruction",
-    description: "Professional paper shredding services in Exeter. Secure document destruction for homes and businesses. BS EN 15713 compliant.",
-    url: "https://papershreddingexeter.co.uk",
-    siteName: "Paper Shredding Exeter",
+    title: "Paper Shredding Bristol | Professional Document Destruction",
+    description: "Professional paper shredding services in Bristol. Secure document destruction for homes and businesses. BS EN 15713 compliant.",
+    url: "https://papershreddingbristol.co.uk",
+    siteName: "Paper Shredding Bristol",
     locale: "en_GB",
     type: "website",
     images: [
@@ -35,14 +35,14 @@ export const metadata: Metadata = {
         url: "https://papershreddingexeter.co.uk/images/cross cut logo new square.png",
         width: 1200,
         height: 630,
-        alt: "Paper Shredding Exeter - Professional Document Destruction",
+        alt: "Paper Shredding Bristol - Professional Document Destruction",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Paper Shredding Exeter | Professional Document Destruction",
-    description: "Professional paper shredding services in Exeter. BS EN 15713 compliant.",
+    title: "Paper Shredding Bristol | Professional Document Destruction",
+    description: "Professional paper shredding services in Bristol. BS EN 15713 compliant.",
     images: ["https://papershreddingexeter.co.uk/images/cross cut logo new square.png"],
   },
   robots: {

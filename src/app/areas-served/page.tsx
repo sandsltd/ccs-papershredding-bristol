@@ -2,19 +2,19 @@ import { MapPin, CheckCircle } from 'lucide-react'
 
 export default function AreasServedPage() {
   const mainAreas = [
-    'Exeter',
-    'Crediton', 
-    'Honiton',
-    'Exmouth'
+    'Bristol',
+    'Bath', 
+    'Gloucester',
+    'Swindon'
   ]
 
   const allAreas = [
-    'Exeter', 'Crediton', 'Honiton', 'Exmouth',
-    'Dawlish', 'Teignmouth', 'Newton Abbot', 'Tiverton',
-    'Cullompton', 'Sidmouth', 'Budleigh Salterton', 'Ottery St Mary',
-    'Topsham', 'Starcross', 'Kenton', 'Pinhoe',
-    'Broadclyst', 'Clyst St Mary', 'Woodbury', 'Lympstone',
-    'Colyton', 'Seaton', 'Axminster', 'Chard'
+    'Bristol', 'Bath', 'Gloucester', 'Swindon',
+    'Cheltenham', 'Weston-super-Mare', 'Taunton', 'Yeovil',
+    'Chippenham', 'Trowbridge', 'Frome', 'Midsomer Norton',
+    'Keynsham', 'Thornbury', 'Yate', 'Bradley Stoke',
+    'Filton', 'Patchway', 'Stoke Gifford', 'Kingswood',
+    'Bathampton', 'Bitton', 'Warmley', 'Pucklechurch'
   ]
 
   return (
@@ -27,7 +27,7 @@ export default function AreasServedPage() {
               Areas We Serve
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Professional paper shredding services across Exeter, Devon and surrounding areas. 
+              Professional paper shredding services across Bristol and surrounding areas. 
               Same-day collections available in most locations.
             </p>
           </div>
@@ -93,7 +93,7 @@ export default function AreasServedPage() {
               All Service Locations
             </h2>
             <p className="text-lg text-gray-600">
-              We provide paper shredding services to the following areas across Devon
+              We provide paper shredding services to the following areas across the region
             </p>
           </div>
 
